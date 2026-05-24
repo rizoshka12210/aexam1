@@ -1,0 +1,11 @@
+/Users/rizoakramov/Desktop/exam1/Domain/bin/Debug/net10.0/Domain.deps.json
+/Users/rizoakramov/Desktop/exam1/Domain/bin/Debug/net10.0/Domain.dll
+/Users/rizoakramov/Desktop/exam1/Domain/bin/Debug/net10.0/Domain.pdb
+/Users/rizoakramov/Desktop/exam1/Domain/obj/Debug/net10.0/Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rizoakramov/Desktop/exam1/Domain/obj/Debug/net10.0/Domain.AssemblyInfoInputs.cache
+/Users/rizoakramov/Desktop/exam1/Domain/obj/Debug/net10.0/Domain.AssemblyInfo.cs
+/Users/rizoakramov/Desktop/exam1/Domain/obj/Debug/net10.0/Domain.csproj.CoreCompileInputs.cache
+/Users/rizoakramov/Desktop/exam1/Domain/obj/Debug/net10.0/Domain.dll
+/Users/rizoakramov/Desktop/exam1/Domain/obj/Debug/net10.0/refint/Domain.dll
+/Users/rizoakramov/Desktop/exam1/Domain/obj/Debug/net10.0/Domain.pdb
+/Users/rizoakramov/Desktop/exam1/Domain/obj/Debug/net10.0/ref/Domain.dll
